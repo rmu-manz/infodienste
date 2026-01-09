@@ -1,0 +1,5 @@
+{
+  "name": "MANZ infoDienste Bestellung",
+  "description": "Digitales, barrierefreies Bestellformular für MANZ infoDienste basierend auf dem offiziellen PDF-Formular (Stand 26.11.2025).",
+  "requestFramePermissions": []
+}
