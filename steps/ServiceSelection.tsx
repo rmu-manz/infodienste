@@ -1,38 +1,36 @@
+
 import React from 'react';
-import { Database, ShieldAlert, Home, FileText, LayoutList, BookOpen, Scale, Search, UserCheck, Building2 } from 'lucide-react';
+import { Database, ShieldAlert, Home, FileText, BookOpen, Scale, Search, UserCheck, Building2 } from 'lucide-react';
 import { FormData } from '../types';
-import { SectionHeader, ServiceCard } from '../components/ui';
+import { SectionHeader } from '../components/ui/SectionHeader';
+import { ServiceCard } from '../components/ui/ServiceCard';
+import { InfoBox } from '../components/ui/InfoBox';
 import { useText } from '../hooks/useText';
 
 interface Props {
   data: FormData;
   update: (fields: Partial<FormData>) => void;
+  errors?: Record<string, string>;
 }
 
-export const ServiceSelection: React.FC<Props> = ({ data, update }) => {
+export const ServiceSelection: React.FC<Props> = ({ data, update, errors }) => {
   const text = useText();
   const t = text.serviceSelection;
 
   return (
-    <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
-      
-      {/* Intro */}
-      <div className="bg-gray-50 p-4 rounded-lg border border-gray-200 text-sm text-gray-600 flex gap-3">
-        <div className="bg-white p-2 rounded-full h-fit border border-gray-100 shadow-sm">
-             <LayoutList className="w-5 h-5 text-manz-red" />
-        </div>
-        <div>
-            <p className="mb-1 font-medium text-gray-900">{t.intro.main}</p>
-            <p>{t.intro.cost} <span className="font-bold">{t.intro.price}</span> {t.intro.vat}</p>
-        </div>
-      </div>
+    <div className="space-y-12 animate-in fade-in slide-in-from-bottom-6 duration-700">
+      {errors?.products && (
+          <div className="animate-in fade-in slide-in-from-top-4">
+              <InfoBox type="error">
+                  {errors.products}
+              </InfoBox>
+          </div>
+      )}
 
-      {/* Grid Selection */}
       <section>
-        <SectionHeader title={t.productsTitle} icon={Database} />
+        <SectionHeader title={t.productsTitle} icon={Database} subtitle="Wählen Sie eine oder mehrere Datenbanken." />
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {/* MANZ Specific */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <ServiceCard 
                 title={t.products.fb.title}
                 description={t.products.fb.desc}
@@ -67,6 +65,14 @@ export const ServiceSelection: React.FC<Props> = ({ data, update }) => {
             />
 
             <ServiceCard 
+                title={t.products.eae.title}
+                description={t.products.eae.desc}
+                icon={Scale}
+                checked={data.eae}
+                onChange={(c) => update({ eae: c })}
+            />
+
+            <ServiceCard 
                 title={t.products.zmr.title}
                 description={t.products.zmr.desc}
                 icon={UserCheck}
@@ -92,10 +98,9 @@ export const ServiceSelection: React.FC<Props> = ({ data, update }) => {
         </div>
       </section>
 
-      {/* Additional Legal Checks */}
-      <section>
+      <section className="bg-manz-bg p-8 rounded-[2.5rem] border border-manz-stroke/30">
         <SectionHeader title={t.bonitaetTitle} icon={ShieldAlert} />
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
              <ServiceCard 
                 title={t.products.ksv.title}
                 description={t.products.ksv.desc}

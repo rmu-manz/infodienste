@@ -1,5 +1,4 @@
 
-
 export interface FormData {
   // Services
   fb: boolean;
@@ -24,6 +23,10 @@ export interface FormData {
   crifUpload?: File | null;
   compliance: boolean;
   complianceConsent: boolean;
+  complianceUpload?: File | null;
+  eae: boolean;
+  eaeAnschriftencode: string;
+  eaeUpload?: File | null;
 
   // WiEReG
   wiereg: boolean;
@@ -108,6 +111,10 @@ export const initialFormData: FormData = {
   crifUpload: null,
   compliance: false,
   complianceConsent: false,
+  complianceUpload: null,
+  eae: false,
+  eaeAnschriftencode: '',
+  eaeUpload: null,
   wiereg: false,
   wieregUpload: null,
   wieregPersonType: 'natural',

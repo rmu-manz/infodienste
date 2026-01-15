@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="de">
   <head>
@@ -11,28 +12,54 @@
           extend: {
             colors: {
               manz: {
-                red: '#d2232a', // Approximation of MANZ logo red
-                dark: '#a01b20',
-                gray: '#f4f4f4'
+                red: '#AE130F',
+                'red-hover': '#991613',
+                secondary: '#656F86',
+                'secondary-hover': '#515C75',
+                'text-basic': '#6D717A',
+                'text-light': '#A3ABBF',
+                bg: '#F5F5F6',
+                'bg-hover': '#E8E8EE',
+                'function-hover': '#DFE1E9',
+                stroke: '#CFD5E5',
+                'info': '#739AD8',
+                'info-light': '#E3EBF7',
+                'success': '#92C181',
+                'success-light': '#E9F3E6',
+                'warning': '#E0AA37',
+                'warning-light': '#F9EED7',
+                'error': '#EA7B9A',
+                'error-light': '#FBE5EB'
               }
+            },
+            borderRadius: {
+              'xl': '0.75rem',
+              '2xl': '1rem',
+              '3xl': '1.5rem',
             }
           }
         }
       }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
-      body { font-family: 'Inter', sans-serif; }
+      body { 
+        font-family: 'Inter', sans-serif; 
+        background-color: #F5F5F6;
+      }
       @media print {
         body {
           -webkit-print-color-adjust: exact;
           print-color-adjust: exact;
+          background-color: white;
         }
         @page {
           margin: 1.5cm;
           size: auto;
         }
       }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
   <script type="importmap">
 {
@@ -47,7 +74,7 @@
 }
 </script>
 </head>
-  <body class="bg-gray-50 text-gray-900">
+  <body class="text-manz-text-basic">
     <div id="root"></div>
   </body>
 </html>

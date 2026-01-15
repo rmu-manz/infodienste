@@ -51,6 +51,7 @@ export const textContent = {
       "price": "38,00 EUR netto",
       "vat": "zzgl. 20 % MwSt. verrechnet."
     },
+    "errorNoProduct": "Bitte wählen Sie mindestens ein Produkt aus, um fortzufahren.",
     "productsTitle": "Produktauswahl",
     "bonitaetTitle": "Bonität & Compliance",
     "products": {
@@ -58,6 +59,7 @@ export const textContent = {
       "gb": { "title": "Grundbuch", "desc": "Zugang zur Grundstücksdatenbank. Antrag für Personenverzeichnis erforderlich." },
       "wiereg": { "title": "WiEReG", "desc": "Register der wirtschaftlichen Eigentümer. Identitätsnachweis erforderlich.", "badge": "NEU" },
       "exda": { "title": "Exekutionsdaten", "desc": "EXDA. Zugang zu Exekutionsdaten für Rechtsanwälte & Notare." },
+      "eae": { "title": "Elektronische Akteneinsicht", "desc": "Einsicht in Gerichtsakten der Justiz. Anschriftencode erforderlich." },
       "zmr": { "title": "Zentrales Melderegister", "desc": "ZMR. Zugang erfordert Gewerbe- oder Legitimationsnachweis." },
       "kv": { "title": "KV-System", "desc": "Kollektivvertragssystem. Verschiedene Varianten verfügbar." },
       "immonet": { "title": "ImmonetZT", "desc": "Immobiliendaten für Ziviltechniker." },
@@ -88,20 +90,22 @@ export const textContent = {
     },
     "gb": {
       "title": "Grundbuch Konfiguration",
-      "anschriftencodes": "Anschriftencodes (nur RA/Notare)",
-      "permissions": "Berechtigung",
-      "allUsers": "Für alle Benutzer:innen",
-      "specificUsers": "Nur spezifische Benutzer:innen",
-      "specificUsersPlaceholder": "E-Mail-Adressen (kommagetrennt)",
-      "reset": "Reset",
-      "antrag": "Antrag PV-GB",
-      "antragSub": "Befugnis gemäß Grundbuchumstellungsgesetz (GUG):",
-      "notar": "Notar:in gemäß § 6 Abs 2 Z 1 GUG",
-      "ra": "Rechtsanwalt/anwältin gemäß § 6 Abs 2 Z 1a GUG",
-      "dienststelle": "Dienststelle gemäß § 6 Abs 2 Z 2 GUG"
+      "text": "Für das Personenverzeichnis der Grundstücksdatenbank ist ein Antrag erforderlich. Bitte füllen Sie die Felder in diesem Formular bei „Antrag – Personenverzeichnis im Grundbuch“ aus.",
+      "anschriftencodes": "ANSCHRIFTENCODES",
+      "anschriftencodesSub": "Für Rechtsanwält:innen/Notar:innen: für Personenverzeichnis hier den/die Anschriftencodes angeben:",
+      "antrag": "Antrag – Personenverzeichnis im Grundbuch",
+      "antragSub": "Ich/Wir beantrage/n die Einrichtung der Berechtigung zur Abfrage im Personenverzeichnis (Grundbuch) via Internetzugang:",
+      "notar": "Als Notar:in bin ich gemäß § 6 Abs 2 Z 1 und Z 1b GUG zur Abfrage des Personenverzeichnisses befugt.",
+      "ra": "Als Rechtsanwält:in bin ich gemäß § 6 Abs 2 Z 1a und Z 1b GUG zur Abfrage des Personenverzeichnisses befugt.",
+      "dienststelle": "Für die Dienststelle ist gemäß § 6 Abs 2 Z 2 GUG die Abfrage des Personenverzeichnisses zur Erfüllung der übertragenen Aufgaben notwendig.",
+      "usersSection": "Es wird daher gebeten, eine entsprechende Berechtigung für folgende Benutzer:innen einzurichten:",
+      "specificUsers": "nur für nachfolgend genannte Benutzer:innen:",
+      "specificUsersPlaceholder": "E-MAIL-ADRESSEN",
+      "liability": "Der/Die Antragsteller:in verpflichtet sich, eine Personenabfrage ausschließlich in den in §§ 6 ff GUG genannten Fällen durchzuführen. Sollte der/die Antragsteller:in oder ihm/ihr zurechenbare Personen dennoch – aus welchen Gründen auch immer – eine unerlaubte Personenabfrage durchführen, wird der/die Antragsteller:in die MANZ´sche Verlags- und Universitätsbuchhandlung GmbH schad- und klaglos halten.",
+      "reset": "Reset"
     },
     "software": {
-      "title": "Software – Drittanbieter",
+      "title": "Software-Anbindung (optional)",
       "medix": "medix-Software (Medix Informatik GmbH)",
       "medixSub": "Direkte Schnittstelle vorhanden.",
       "other": "Andere Software / Drittanbieter:",
@@ -143,11 +147,23 @@ export const textContent = {
       }
     },
     "legal": {
-      "title": "Rechtliche Bestätigungen",
-      "ksv": "KSV1870",
-      "ksvText": "Bestätigung des berechtigten Interesses gemäß Art 6 Abs 1 lit f DSGVO.",
-      "crif": "CRIF",
-      "crifText": "Bestätigung zur Abfrage ausschließlich bei berechtigtem Interesse."
+      "title": "Konfiguration",
+      "ksv": "KSV1870 Konfiguration",
+      "ksvText": "Für die Bestellung ist die Vorlage eines Identitätsnachweises erforderlich. Für die Inanspruchnahme der KSV-Datenbank gelten – soweit anwendbar – zusätzlich die Verpflichtungen aus den KSV-AGB, abrufbar unter ksv.at/agb. Der/Die Antragsteller:in verpflichtet sich, eine Abfrage in der KSV-Datenbank ausschließlich nur dann durchzuführen, wenn zum Zeitpunkt des Abrufs ein berechtigtes Interesse iSd Art 6 Abs 1 lit f DSGVO oder eine Einwilligung der betroffenen Person besteht.",
+      "crif": "CRIF Konfiguration",
+      "crifText": "Für die Bestellung ist die Vorlage eines Identitätsnachweises erforderlich. Für die Inanspruchnahme der CRIF-Datenbank gelten zusätzlich alle Verpflichtungen aus den CRIF-AGB, abrufbar unter crif.at/agb. Der/Die Antragsteller:in verpflichtet sich, eine Abfrage in der CRIF-Datenbank ausschließlich nur dann durchzuführen, wenn zum Zeitpunkt des Abrufs ein berechtigtes Interesse iSd Art 6 Abs 1 lit f DSGVO oder eine Einwilligung der betroffenen Person besteht. Bitte beachten Sie, dass bei LogIn in die CRIF-Datenbank automatisiert Daten (diese sind: Kundennummer, Kundenname, User-ID und Adressdaten) an CRIF zur Vertragserfüllung weitergeleitet werden. Weitere Informationen zum Datenschutz entnehmen Sie bitte der Rückseite des Formulars.",
+      "compliance": "Compliance Screening Konfiguration",
+      "complianceText": "Für die Bestellung ist die Vorlage eines Identitätsnachweises erforderlich. Für die Inanspruchnahme von Compliance Screenings gelten – soweit anwendbar – zusätzlich die Verpflichtungen aus den Compass-Webportal AGB abrufbar unter compass.at/compass-v3/agb/agb-compass-de-07-02-2025.pdf. Der/Die Antragsteller:in verpflichtet sich, ein Compliance Screening ausschließlich nur dann durchzuführen, wenn zum Zeitpunkt des Abrufs ein berechtigtes Interesse iSd Art 6 Abs lit f DSGVO oder eine Einwilligung der betroffenen Person besteht.",
+      "eae": "Elektronische Akteneinsicht Konfiguration",
+      "eaeLabels": {
+        "anschriftencode": "Anschriftencode",
+        "anschriftencodeSub": "Eindeutiger Identifizierungscode für die Akteneinsicht."
+      },
+      "exda": "Exekutionsdaten (EXDA) Konfiguration",
+      "exdaLabels": {
+        "anschriftencodes": "Anschriftencodes",
+        "anschriftencodesSub": "Für Rechtsanwält:innen/Notar:innen: für Exekutionsdaten hier den/die Anschriftencodes (nur N, R, J) angeben:"
+      }
     }
   },
   "customerData": {
@@ -166,8 +182,7 @@ export const textContent = {
       "titel": "Titel", "vorname": "Vorname", "nachname": "Nachname",
       "strasse": "Straße", "hausnr": "Hausnr.", "stiege": "Stiege", "tuer": "Tür",
       "plz": "PLZ", "ort": "Ort/Land", "gebDatum": "Geb. Datum",
-      "email": "E-Mail", "website": "Website", "telefon": "Telefon", "fax": "Fax",
-      "telSub": "+43 1 123456"
+      "email": "E-Mail", "website": "Website", "telefon": "Telefon", "fax": "Fax"
     },
     "admin": {
       "title": "Administrator:in",
@@ -229,4 +244,4 @@ export const textContent = {
       "noPayment": "Keine Zahlungsdaten"
     }
   }
-};
+}
