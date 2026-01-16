@@ -1,5 +1,5 @@
 
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { initialFormData, FormData } from '../types';
 import { validateStep as performValidation } from '../validation/validateForm';
 import { useText } from './useText';
@@ -67,6 +67,7 @@ export const useOrderForm = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  // Fixed React namespace error by adding React import at the top
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     if (validate(currentStep)) {

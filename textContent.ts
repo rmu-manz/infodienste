@@ -1,4 +1,3 @@
-
 export const textContent = {
   "app": {
     "title": "MANZ",
@@ -113,7 +112,7 @@ export const textContent = {
     },
     "zmr": {
       "title": "ZMR Nachweis",
-      "warning": "Gemäß § 16a Abs 5 MeldeG wird nur bestimmten Personen der Zugang zum Zentralen Melderegister gestattet. Dem Antrag ist ein Gewerbenachweis (Firmenbuchauszug, Bescheid, GISA-Auszug, etc.) oder bei Rechtsanwält:innen/Notar:innen ein Legitimationsnachweis (Anwaltsausweis, Auszug der jeweiligen Kammer) anzuschließen. Zusätzlich ist ein ZMR-Antrag des Bundesministeriums für Inneres auf Zuweisung einer Abfrageberechtigung auszufüllen, abrufbar unter: manz.at/fileadmin/media/produkte/zmr/zmr-antrag-zugang.pdf.",
+      "warning": "Gemäß § 16a Abs 5 MeldeG wird nur bestimmten Personen der Zugang zum Zentralen Melderegister gestattet. Dem Antrag ist ein Gewerbenachweis (Firmenbuchauszug, Bescheid, GISA-Auszug, etc.) oder bei Rechtsanwält:innen/Notar:innen ein Legitimationsnachweis (Anwaltsausweis, Auszug der jeweiligen Kammer) anschließen. Zusätzlich ist ein ZMR-Antrag des Bundesministeriums für Inneres auf Zuweisung einer Abfrageberechtigung auszufüllen, abrufbar unter: manz.at/fileadmin/media/produkte/zmr/zmr-antrag-zugang.pdf.",
       "uploadLabel": "Dokumentenupload",
       "uploadNote": "Unterstützte Formate: PDF, JPG, PNG (Max. 5MB)"
     },
@@ -231,7 +230,7 @@ export const textContent = {
     "manualSignatureBox": {
         "title": "Manuelle Unterschrift erforderlich?",
         "text": "Falls Sie dieses Formular ausdrucken und handschriftlich unterschreiben lassen, senden Sie den Scan bitte an:",
-        "email": "bestellen@manz.at"
+        "email": "vertrieb@manz.at"
     },
     "servicesTitle": "Gewählte Dienste",
     "noServices": "Keine Dienste ausgewählt.",

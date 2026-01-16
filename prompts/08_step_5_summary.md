@@ -25,7 +25,7 @@
     *   **Digitale Unterschrift:** Binde das `SignaturePad` aus Sektion 3 ein.
     *   **Manuelle Unterschrift (PDF):**
         *   Wenn der Nutzer *nicht* digital unterschreibt (Feld leer), muss beim PDF-Export eine horizontale Linie mit "Unterschrift" darunter gerendert werden (CSS `print:block`, sonst `hidden`).
-        *   Füge eine `InfoBox` hinzu, die erklärt: "Falls Sie ausdrucken und handschriftlich unterschreiben: Scan an bestellen@manz.at".
+        *   Füge eine `InfoBox` hinzu, die erklärt: "Falls Sie ausdrucken und handschriftlich unterschreiben: Scan an vertrieb@manz.at".
 
 4.  **PDF Export Logik (`src/utils/pdfExport.ts`):**
     *   Implementiere eine Funktion `exportToPdf(element: HTMLElement, data: FormData)`.
